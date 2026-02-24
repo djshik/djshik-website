@@ -1,0 +1,1 @@
+console.log("DJ Shik Website Loaded");

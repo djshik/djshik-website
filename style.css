@@ -1,0 +1,87 @@
+body {
+margin: 0;
+font-family: 'Poppins', sans-serif;
+background: #0b0b0f;
+color: white;
+}
+
+.navbar {
+display: flex;
+justify-content: space-between;
+padding: 20px 40px;
+background: rgba(0,0,0,0.8);
+position: sticky;
+top: 0;
+}
+
+.logo {
+font-weight: 700;
+color: gold;
+}
+
+.navbar ul {
+list-style: none;
+display: flex;
+gap: 20px;
+}
+
+.navbar a {
+color: white;
+text-decoration: none;
+}
+
+.hero {
+height: 90vh;
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+text-align: center;
+background: linear-gradient(black, #111);
+}
+
+.btn {
+background: gold;
+color: black;
+padding: 12px 24px;
+border-radius: 30px;
+text-decoration: none;
+font-weight: 600;
+}
+
+section {
+padding: 80px 40px;
+text-align: center;
+}
+
+.cards {
+display: flex;
+gap: 20px;
+justify-content: center;
+flex-wrap: wrap;
+}
+
+.card {
+background: #111;
+padding: 40px;
+border-radius: 12px;
+border: 1px solid #222;
+}
+
+.gallery-grid {
+display: flex;
+gap: 20px;
+justify-content: center;
+}
+
+.placeholder {
+width: 250px;
+height: 200px;
+background: #222;
+border-radius: 10px;
+}
+
+footer {
+padding: 20px;
+background: black;
+}
